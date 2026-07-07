@@ -1,0 +1,16 @@
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.local
+data/chroma/
+data/*.db
+!data/.gitkeep
+*.db
+.DS_Store
+.idea/
+.vscode/
+.pytest_cache/
+.ruff_cache/
+htmlcov/
+.coverage

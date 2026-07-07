@@ -1,0 +1,1 @@
+"""MailGenius AI test suite."""
